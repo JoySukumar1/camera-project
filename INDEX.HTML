@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Video Testimony</title>
+
+            <style>
+                video{
+                    width: 400px;
+                    height: 300px;
+                    background: #000;
+                    margin-bottom: 10px;
+                }
+
+                button{
+                    padding: 10px 20px;
+                    margin-right: 10px;
+                    font-size: 16px;
+                    cursor: pointer;
+                }
+            </style>
+            
+            <script src="script.js" defer></script>
+
+    </head>
+
+    <body>
+        <h2> Camera Project </h2>
+
+        <video id = "video_preview" autoplay></video><br>
+
+        <button id="start">Start Camera</button>
+        <button id="stop" disabled>stop Camera</button>
+    </body>
+</html>
